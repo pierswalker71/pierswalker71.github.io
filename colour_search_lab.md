@@ -10,7 +10,7 @@ This project is an interactive experiment exploring how colour discrimination an
   <img src="https://raw.githubusercontent.com/pierswalker71/Colour_search_lab/main/images/2026-12-18_search_field.png"
        alt="A rectangular field of coloured dots containing hidden characters"
        width="520">
-  <figcaption><em>Can you detect anything hidden in this image? Can you identify what it is?</em></figcaption>
+  <figcaption><em>Can you detect anything hidden in this image? Can you recognise whether it has 1 or 2 characters? Can you identify what they are?</em></figcaption>
 </figure>
 
 ---
