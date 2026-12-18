@@ -51,10 +51,10 @@ Users can progressively adjust colour separation to explore their own detection,
 
 <!-- Image: A composite of three examples of the same target at increasing levels of colour separation. Keep all other parameters identical. -->
 
-<figure>
+<figure style="margin: 1em 0;">
   <img src="https://raw.githubusercontent.com/pierswalker71/Colour_search_lab/main/images/2026-12-18_multiple_levels.png"
        alt="Three examples of the same hidden target at increasing levels of colour separation"
-       width="720">
+       style="width: 100%; height: auto;">
   <figcaption><em>The same target at increasing levels of colour separation. At what point can you detect, recognise and identify it?</em></figcaption>
 </figure>
 
