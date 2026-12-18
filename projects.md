@@ -81,5 +81,25 @@ It demonstrates how an organisation could move beyond manually testing individua
 [View project repository](https://github.com/pierswalker71/Simulation_Optimisation)
 
 ---
+## Colour Search Laboratory
+An interactive tool exploring how colour discrimination and prior expectations influence our ability to see hidden characters in colour blindness tests.
+
+The project started with asking whether knowing where to look, and expecting something to be present, makes it easier to see?
+
+The tool generates a random scene of coloured dots containing hidden characters at unpredictable locations, or no characters at all. 
+Users can adjust the degree of colour separation between the characters and the background, then separately the level of background noise, and the brightness contrast to explore three distinct levels of visual discrimination: Detection, Recognition and Identification.
+
+The project demonstrates at how a hypothesis about human perception can be translated into an interactive, repeatable experiment. It is intended for explorative use only and not any clinical diagnosis.
+
+**Domain**: Human factors, visual perception, accessibility
+**Problem type**: Experimental design, perceptual sensitivity
+**Users**: Individuals exploring colour vision, educators, researchers
+**Methods**: Procedural image generation, mathematical colour modelling, controlled randomisation, sensitivity analysis
+**Tags**: `Human factors` `Experimental design` `Colour vision` `Interactive visualisation` `HTML/JavaScript`
+
+### 👉[**Read project case study**](https://pierswalker71.github.io/colour_search_lab)
+
+[View project repository](https://github.com/pierswalker71/Colour_search_lab)
+---
 **←[Back to home page](https://pierswalker71.github.io)**
 
