@@ -44,9 +44,9 @@ The tool combines school-level data with official location information and gener
 It is designed as a decision-support aid to give officers a useful starting point for scenario planning, discussion and refinement.
 
 **Domain:** Local government, education  
-**Problem type:** Operational allocation, decision support  
-**Users:** Local authority officers, service managers, education teams  
-**Methods:** Rule-based sorting and distribution, geospatial review, scenario testing  
+**Problem type:** Operational allocation, decision support      
+**Users:** Local authority officers, service managers, education teams      
+**Methods:** Rule-based sorting and distribution, geospatial review, scenario testing
 
 **Tags:** `Decision support` `Local Authority` `Operational planning` `Marimo app`
 
@@ -82,6 +82,10 @@ It demonstrates how an organisation could move beyond manually testing individua
 
 ---
 ## Colour Search Laboratory
+<img src="https://raw.githubusercontent.com/pierswalker71/Colour_search_lab/main/images/2026-12-18_search_field.png"
+  alt="Colour blindness search field showing coloured dots"
+  width="600">
+  
 An interactive tool exploring how colour discrimination and prior expectations influence our ability to see hidden characters in colour blindness tests.
 
 The project started with asking whether knowing where to look, and expecting something to be present, makes it easier to see?
@@ -91,15 +95,18 @@ Users can adjust the degree of colour separation between the characters and the 
 
 The project demonstrates at how a hypothesis about human perception can be translated into an interactive, repeatable experiment. It is intended for explorative use only and not any clinical diagnosis.
 
-**Domain**: Human factors, visual perception, accessibility
-**Problem type**: Experimental design, perceptual sensitivity
-**Users**: Individuals exploring colour vision, educators, researchers
-**Methods**: Procedural image generation, mathematical colour modelling, controlled randomisation, sensitivity analysis
+
+**Domain**: Human factors, visual perception, accessibility  
+**Problem type**: Experimental design, perceptual sensitivity  
+**Users**: Individuals exploring colour vision, educators, researchers  
+**Methods**: Procedural image generation, mathematical colour modelling, controlled randomisation, sensitivity analysis  
+
 **Tags**: `Human factors` `Experimental design` `Colour vision` `Interactive visualisation` `HTML/JavaScript`
 
 ### 👉[**Read project case study**](https://pierswalker71.github.io/colour_search_lab)
 
 [View project repository](https://github.com/pierswalker71/Colour_search_lab)
+
 ---
 **←[Back to home page](https://pierswalker71.github.io)**
 
