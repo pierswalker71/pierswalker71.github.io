@@ -103,7 +103,7 @@ The project demonstrates at how a hypothesis about human perception can be trans
 
 **Tags**: `Human factors` `Experimental design` `Colour vision` `Interactive visualisation` `HTML/JavaScript`
 
-### 👉[**Read project case study**](https://github.com/pierswalker71/pierswalker71.github.io/blob/main/colour_search_lab.md)
+### 👉[**Read project case study**](https://pierswalker71.github.io/colour_search_lab.md)
 
 [View project repository](https://github.com/pierswalker71/Colour_search_lab)
 
