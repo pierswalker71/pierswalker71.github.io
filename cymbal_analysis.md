@@ -125,6 +125,7 @@ The sound of a cymbal is not static. Its acoustic characteristics evolve continu
 
 Different frequency components may decay at different rates, changing the perceived sound of the cymbal over time.
 
+<figure style="margin: 1em 0;">
   <img src="https://raw.githubusercontent.com/pierswalker71/cymbal_analysis/main/images/2026-12-19_freq_over_time_normalised.png"
        alt="Changes in sound energy within individual frequency bands over time"
        style="width: 100%; height: auto;">
