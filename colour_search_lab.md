@@ -71,6 +71,14 @@ The tool uses seeded randomisation and shareable setup codes, allowing individua
 
 ---
 
+## Try It Yourself
+
+👉[**Launch the Colour Search Laboratory**](https://pierswalker71.github.io/Colour_search_lab/colour_search.html)
+
+[View the project repository](https://github.com/pierswalker71/Colour_search_lab)
+
+---
+
 ## Technical Approach
 
 The application is implemented as a single, self-contained HTML file using JavaScript and HTML Canvas. All images are generated dynamically within the browser.
@@ -104,14 +112,6 @@ It is interesting to explore colour-blindness and perceptual testing, building a
 It demonstrates identifying colour discrimination variables, designing repeatable experiments and developing interactive tools to explore human behaviour.
 
 It also illustrates an important consideration in the design of human-centred systems: the information available to a person, and their expectations about that information, may influence their ability to perceive and interpret it.
-
----
-
-## Try It Yourself
-
-[Launch the Colour Search Laboratory](https://pierswalker71.github.io/Colour_search_lab/colour_search.html)
-
-[View the project repository](https://github.com/pierswalker71/Colour_search_lab)
 
 ---
 
