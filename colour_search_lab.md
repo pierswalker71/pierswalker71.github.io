@@ -1,6 +1,6 @@
 ---
 title: Colour Search Laboratory
-description: An interactive tool to explore colour discrimination.
+description: An interactive tool to explore how colour discrimination and prior expectations influence our ability to see hidden characters.
 image: https://raw.githubusercontent.com/pierswalker71/Colour_search_lab/main/images/2026-12-19_colour_search_front_page.png
 ---
 
