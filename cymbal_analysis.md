@@ -190,6 +190,37 @@ However, given the complex and often inharmonic nature of cymbal sounds, pitch e
 ## Cymbal Comparison
 Here 3 cymbals of different sizes are compared size by side, as small 12 inch splash cymbal, a 16 inch crash cymbal, and the 20 inch ride cymbal.
 
+
+### Audio
+
+<figure style="margin: 1em 0;">
+  <audio controls preload="none" style="width: 80%;">
+    <source src="https://raw.githubusercontent.com/pierswalker71/cymbal_analysis/main/2024-09-28%2012in419g%20(Sa%20splash)%20-%20stick%20-%20crash.wav"
+            type="audio/wav">
+  </audio>
+  <figcaption><em>Sabian 12-inch, 419g splash cymbal.</em></figcaption>
+</figure>
+
+<br>
+
+<figure style="margin: 1em 0;">
+  <audio controls preload="none" style="width: 80%;">
+    <source src="https://raw.githubusercontent.com/pierswalker71/cymbal_analysis/main/2024-09-28%2016in1143g%20(Sa%20crash)%20-%20stick%20-%20crash.wav"
+            type="audio/wav">
+  </audio>
+  <figcaption><em>Sabian 16-inch, 1143g crash cymbal.</em></figcaption>
+</figure>
+
+<br>
+
+<figure style="margin: 1em 0;">
+  <audio controls preload="none" style="width: 80%;">
+    <source src="https://raw.githubusercontent.com/pierswalker71/cymbal_analysis/main/2024-08-28%2020in2786g%20(Sa%20ride)%20-%20stick%20-%20crash.wav"
+            type="audio/wav">
+  </audio>
+  <figcaption><em>Sabian 20-inch, 2786g ride cymbal, struck as a crash.</em></figcaption>
+</figure>
+
 ### Time waveforms
 
 <figure style="margin: 1em 0;">
