@@ -218,7 +218,7 @@ Here 3 cymbals of different sizes are compared size by side, as small 12 inch sp
     <source src="https://raw.githubusercontent.com/pierswalker71/cymbal_analysis/main/2024-08-28%2020in2786g%20(Sa%20ride)%20-%20stick%20-%20crash.wav"
             type="audio/wav">
   </audio>
-  <figcaption><em>Sabian 20-inch, 2786g ride cymbal, struck as a crash.</em></figcaption>
+  <figcaption><em>Sabian 20-inch, 2786g ride cymbal.</em></figcaption>
 </figure>
 
 ### Time waveforms
@@ -229,6 +229,7 @@ Here 3 cymbals of different sizes are compared size by side, as small 12 inch sp
        style="width: 100%; height: auto;">
   <figcaption><em>Comparison of time waveform.</em></figcaption>
 </figure
+  
 <br>
 
 ### Frequency bands
@@ -239,6 +240,7 @@ Here 3 cymbals of different sizes are compared size by side, as small 12 inch sp
        style="width: 100%; height: auto;">
   <figcaption><em>Comparison of energy in frequency bands.</em></figcaption>
 </figure>
+
 <br>
 
 ### Frequency spectrum
@@ -249,6 +251,7 @@ Here 3 cymbals of different sizes are compared size by side, as small 12 inch sp
        style="width: 100%; height: auto;">
   <figcaption><em>Comparison of frequency spectrum.</em></figcaption>
 </figure>
+
 <br>
 
 ### Cumulative energy
@@ -259,6 +262,7 @@ Here 3 cymbals of different sizes are compared size by side, as small 12 inch sp
        style="width: 100%; height: auto;">
   <figcaption><em>Comparison of cumulative energy.</em></figcaption>
 </figure>
+
 <br>
 
 ### Dominant peak frequencies
@@ -269,6 +273,7 @@ Here 3 cymbals of different sizes are compared size by side, as small 12 inch sp
        style="width: 100%; height: auto;">
   <figcaption><em>Comparison of dominant frequencies.</em></figcaption>
 </figure>
+
 <br>
 
 ### Fundamental pitches
@@ -279,7 +284,9 @@ Here 3 cymbals of different sizes are compared size by side, as small 12 inch sp
        style="width: 100%; height: auto;">
   <figcaption><em>Comparison of fundamental pitches.</em></figcaption>
 </figure>
+
 <br>
+
 
 ## Try It Yourself
 
