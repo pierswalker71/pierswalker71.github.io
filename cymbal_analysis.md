@@ -188,7 +188,7 @@ However, given the complex and often inharmonic nature of cymbal sounds, pitch e
 ---
 
 ## Cymbal Comparison
-Here 3 cymbals of different sizes are compared size by side, as small 12 inch splash cymbal, a 16 inch crash cymbal, and the 20 inch ride cymbal.
+Here 3 cymbals of different sizes are compared size by side, a small 12 inch splash cymbal, a 16 inch crash cymbal, and the 20 inch ride cymbal.
 
 
 ### Audio
@@ -228,7 +228,7 @@ Here 3 cymbals of different sizes are compared size by side, as small 12 inch sp
        alt="Comparison of time waveform for three different cymbals"
        style="width: 100%; height: auto;">
   <figcaption><em>Comparison of time waveform.</em></figcaption>
-</figure
+</figure>
   
 <br>
 
