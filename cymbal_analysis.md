@@ -89,7 +89,6 @@ This provides a quantitative way of exploring the balance between lower and high
   <figcaption><em>The distribution of sound energy and prominent frequency peaks across the frequency bands.</em></figcaption>
 </figure>
 <br>
-
 For this particular cymbal, the three bands containing the most energy are:
 
 | Frequency band | Frequency range | Proportion of total energy |
@@ -115,7 +114,6 @@ Frequency components are ranked by their energy contribution. The tool examines 
   <figcaption><em>Exploring which frequencies collectively contribute the greatest proportion of the sound energy.</em></figcaption>
 </figure>  
 <br>
-
 This provides another way to investigate whether the sound energy is concentrated within a relatively narrow set of frequencies or distributed more widely.
 In this case, the most energy dense frequencies are firstly in the **250-500Hz low midrange**, then the **500-2kHz midrange** frequencies contribute, with just two specific frequencies in the **upper midrange** providing energy within the top 50% of all energy distribution.
 
@@ -133,7 +131,6 @@ Different frequency components may decay at different rates, changing the percei
   <figcaption><em>The evolution of sound energy within each frequency band following the initial strike.</em></figcaption>
 </figure>
 <br>
-
 Examining these changes provides insight into the relationship between the initial impact, the subsequent cymbal's sustain. 
 For example, here the **250-500Hz lower midrange** and **500-2kHz midrange** bands maintain their high energy significantly longer over the course of 10 seconds than the other bands.
 
@@ -154,7 +151,6 @@ K-means clustering is then applied to identify groups of frequently occurring do
   <figcaption><em>Changes in the dominant frequency over time.</em></figcaption>
 </figure>
 <br>
-
 For this recording, the three frequency cluster centres are:
 
 - **239 Hz bass**
@@ -180,7 +176,6 @@ Pitch estimation is applied throughout the recording, followed by clustering of 
   <figcaption><em>Estimated fundamental pitches at different points in the recording.</em></figcaption>
 </figure>
 <br>
-
 For this recording, the two cluster centres are:
 
 - **106 Hz bass**
