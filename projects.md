@@ -108,5 +108,28 @@ The project demonstrates at how a hypothesis about human perception can be trans
 [View project repository](https://github.com/pierswalker71/Colour_search_lab)
 
 ---
+
+## Cymbal Analysis
+
+An interactive engineering analysis tool exploring ways to visualise and better understand the acoustic characteristics of drumkit cymbals.
+
+The project started with asking whether the subjective language used by drummers to describe cymbals, such as bright, dark, dry and washy, could be made made to match with measurable acoustic properties.
+
+The tool uses recordings of cymbals of different sizes, weights and types to explore sound decay, frequency spectra, energy distribution and how frequency characteristics evolve over time. Users can listen to each cymbal and investigate its acoustic properties through interactive visualisations and descriptive statistics.
+
+The project demonstrates how digital signal processing and data visualisation can be used to investigate physical phenomena and provide insight into subjective human experiences.
+
+**Domain**: Acoustics, audio engineering, music  
+**Problem type**: Exploratory analysis, acoustic characterisation  
+**Users**: Musicians, audio engineers, acoustics enthusiasts  
+**Methods**: Digital signal processing, Fourier analysis, spectral analysis, pitch estimation, K-means clustering  
+
+**Tags**: `Signal processing` `Acoustics` `Exploratory data analysis` `Interactive visualisation` `Python` `Streamlit`
+
+### 👉[**Read project case study**](https://pierswalker71.github.io/cymbal_analysis)
+
+[View project repository](https://github.com/pierswalker71/cymbal_analysis)
+
+---
 **←[Back to home page](https://pierswalker71.github.io)**
 
