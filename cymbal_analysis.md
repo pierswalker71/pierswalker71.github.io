@@ -187,6 +187,68 @@ However, given the complex and often inharmonic nature of cymbal sounds, pitch e
 
 ---
 
+## Cymbal Comparison
+Here 3 cymbals of different sizes are compared size by side, as small 12 inch splash cymbal, a 16 inch crash cymbal, and the 20 inch ride cymbal.
+
+### Time waveforms
+
+<figure style="margin: 1em 0;">
+  <img src="https://raw.githubusercontent.com/pierswalker71/cymbal_analysis/main/images/2026-12-19_comparison_waveform.png"
+       alt="Comparison of time waveform for three different cymbals"
+       style="width: 100%; height: auto;">
+  <figcaption><em>Comparison of time waveform.</em></figcaption>
+</figure
+<br>
+
+### Frequency bands
+
+<figure style="margin: 1em 0;">
+  <img src="https://raw.githubusercontent.com/pierswalker71/cymbal_analysis/main/images/2026-12-19_comparison_freq_bands.png"
+       alt="Comparison of frequency bands for three different cymbals"
+       style="width: 100%; height: auto;">
+  <figcaption><em>Comparison of energy in frequency bands.</em></figcaption>
+</figure>
+<br>
+
+### Frequency spectrum
+
+<figure style="margin: 1em 0;">
+  <img src="https://raw.githubusercontent.com/pierswalker71/cymbal_analysis/main/images/2026-12-19_comparison_freq_spectrum.png"
+       alt="Comparison of frequency spectrum"
+       style="width: 100%; height: auto;">
+  <figcaption><em>Comparison of frequency spectrum.</em></figcaption>
+</figure>
+<br>
+
+### Cumulative energy
+
+<figure style="margin: 1em 0;">
+  <img src="https://raw.githubusercontent.com/pierswalker71/cymbal_analysis/main/images/2026-12-19_comparison_cumul_energy.png"
+       alt="Comparison of cumulative energy"
+       style="width: 100%; height: auto;">
+  <figcaption><em>Comparison of cumulative energy.</em></figcaption>
+</figure>
+<br>
+
+### Dominant peak frequencies
+
+<figure style="margin: 1em 0;">
+  <img src="https://raw.githubusercontent.com/pierswalker71/cymbal_analysis/main/images/2026-12-19_comparison_peak_freq.png"
+       alt="Comparison of dominant frequencies"
+       style="width: 100%; height: auto;">
+  <figcaption><em>Comparison of dominant frequencies.</em></figcaption>
+</figure>
+<br>
+
+### Fundamental pitches
+
+<figure style="margin: 1em 0;">
+  <img src="https://raw.githubusercontent.com/pierswalker71/cymbal_analysis/main/images/2026-12-19_comparison_fundamental_pitch.png"
+       alt="Comparison of fundamental pitches"
+       style="width: 100%; height: auto;">
+  <figcaption><em>Comparison of fundamental pitches.</em></figcaption>
+</figure>
+<br>
 
 ## Try It Yourself
 
