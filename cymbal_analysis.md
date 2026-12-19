@@ -296,7 +296,7 @@ Here 3 cymbals of different sizes are compared size by side, a small 12 inch spl
 
 ## Try It Yourself
 
-👉**[Launch the Cymbal Analysis tool]**(https://cymbalanalysis-uzfyekmvrxnjshc9ggy8t3.streamlit.app/)
+👉[**Launch the Cymbal Analysis tool**](https://cymbalanalysis-uzfyekmvrxnjshc9ggy8t3.streamlit.app/)
 
 [View the project repository](https://github.com/pierswalker71/cymbal_analysis)
 
