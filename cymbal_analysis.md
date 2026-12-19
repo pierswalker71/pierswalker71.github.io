@@ -187,6 +187,13 @@ However, given the complex and often inharmonic nature of cymbal sounds, pitch e
 
 ---
 
+
+## Try It Yourself
+
+👉**[Launch the Cymbal Analysis tool]**(https://cymbalanalysis-uzfyekmvrxnjshc9ggy8t3.streamlit.app/)
+
+[View the project repository](https://github.com/pierswalker71/cymbal_analysis)
+
 ## Technical Approach
 
 The application is developed in Python and deployed as an interactive Streamlit application.
@@ -230,13 +237,6 @@ It demonstrates how digital signal processing and data visualisation can be used
 
 It also illustrates a broader data science challenge: identifying measurable features that meaningfully represent characteristics which humans recognise intuitively but find difficult to define quantitatively.
 
----
-
-## Try It Yourself
-
-[Launch the Cymbal Analysis tool](https://cymbalanalysis-uzfyekmvrxnjshc9ggy8t3.streamlit.app/)
-
-[View the project repository](https://github.com/pierswalker71/cymbal_analysis)
 
 ---
 
