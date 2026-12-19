@@ -1,9 +1,7 @@
 # Selected Projects
-A curated selection of projects demonstrating how data science, AI-enabled tools and systems thinking can be applied to practical operational problems.
+A collection of projects exploring the practical application of data science, AI, analytical methods and technology to a range of problems and ideas.
 
-The emphasis is on useful, credible work shaped by real workflows, organisational constraints, stakeholder needs and decision-making contexts. These projects vary in scope and method, but each demonstrates some combination of problem framing, data preparation, analytical design, interactive tooling, modelling, automation or operational decision support.
-
-The aim is not to present isolated code samples. It is to show how analytical and AI-enabled approaches can be embedded into systems that people can use, trust and understand.
+The projects can vary in scope and approach, from addressing operational challenges and decision-making needs to exploring techniques, tools or ideas. A common thread is an interest in understanding problems, working with data and developing useful solutions, with consideration for how technical approaches translate into practical value.
 
 ---
 
@@ -15,7 +13,7 @@ The aim is not to present isolated code samples. It is to show how analytical an
 
 An interactive forecasting tool that trains an ensemble of machine learning models on historical time series data and combines their predictions into a single forecast with confidence bounds.
 
-The tool guides users through a structured workflow — uploading data, checking quality, setting a forecast horizon and running the ensemble — with automated model tuning, cross-validated back-testing and interpretable results. Forecast uncertainty is communicated visually through confidence bands derived from the spread of individual model predictions.
+The tool guides users through a structured workflow: uploading data, checking quality, setting a forecast horizon then running the ensemble with automated model tuning, cross-validated back-testing and interpretable results. Forecast uncertainty is communicated visually through confidence bands derived from the spread of individual model predictions.
 
 It is designed to give analysts and planners a rigorous, evidence-based forecast without requiring any knowledge of machine learning.
 
@@ -41,7 +39,7 @@ An interactive app designed to help local authorities create fair, geographicall
 
 The tool combines school-level data with official location information and generates proposed groups that balance school counts, pupil numbers and geographic practicality. Users can adjust assumptions, review summary metrics and inspect the proposed allocation on an interactive map.
 
-It is designed as a decision-support aid to give officers a useful starting point for scenario planning, discussion and refinement.
+It is designed as a prototype decision-support aid to give officers a useful starting point for scenario planning, discussion and refinement.
 
 **Domain:** Local government, education  
 **Problem type:** Operational allocation, decision support      
@@ -111,6 +109,10 @@ The project demonstrates at how a hypothesis about human perception can be trans
 
 ## Cymbal Analysis
 
+<img src="https://raw.githubusercontent.com/pierswalker71/cymbal_analysis/main/images/2026-12-19_freq_spectrum_log-log.png"
+     alt="Frequency spectrum of a cymbal crash"
+     width="800">
+     
 An interactive engineering analysis tool exploring ways to visualise and better understand the acoustic characteristics of drumkit cymbals.
 
 The project started with asking whether the subjective language used by drummers to describe cymbals, such as bright, dark, dry and washy, could be made made to match with measurable acoustic properties.
