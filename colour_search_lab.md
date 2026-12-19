@@ -1,7 +1,7 @@
 ---
 title: Colour Search Laboratory
 description: An interactive tool to explore colour discrimination.
-image: https://raw.githubusercontent.com/pierswalker71/Colour_search_lab/main/images/2026-12-18_search_field.png
+image: https://raw.githubusercontent.com/pierswalker71/Colour_search_lab/main/images/colour-field-850969973.png
 ---
 
 # Colour Search Laboratory
