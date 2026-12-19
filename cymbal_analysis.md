@@ -1,3 +1,9 @@
+---
+title: Cymbal Analysis
+description: An interactive engineering analysis tool exploring the acoustic characteristics of drumkit cymbals.
+image: https://raw.githubusercontent.com/pierswalker71/cymbal_analysis/main/images/2026-12-19_freq_spectrum_log-log.png
+---
+
 # Cymbal Analysis
 
 ## Exploring the relationship between acoustic characteristics and the perceived sound of cymbals
