@@ -129,7 +129,7 @@ Different frequency components may decay at different rates, changing the percei
   <img src="https://raw.githubusercontent.com/pierswalker71/cymbal_analysis/main/images/2026-12-19_freq_over_time_normalised.png"
        alt="Changes in sound energy within individual frequency bands over time"
        style="width: 100%; height: auto;">
-  <figcaption><em>The evolution of sound energy within each frequency band following the initial strike.</em></figcaption>
+  <figcaption><em>The evolution of normalised sound energy within each frequency band following the initial strike.</em></figcaption>
 </figure>
 <br>
 Examining these changes provides insight into the relationship between the initial impact, the subsequent cymbal's sustain. 
