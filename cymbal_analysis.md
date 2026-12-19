@@ -88,7 +88,6 @@ This provides a quantitative way of exploring the balance between lower and high
        style="width: 100%; height: auto;">
   <figcaption><em>The distribution of sound energy and prominent frequency peaks across the frequency bands.</em></figcaption>
 </figure>
-
 <br>
 
 For this particular cymbal, the three bands containing the most energy are:
@@ -115,7 +114,6 @@ Frequency components are ranked by their energy contribution. The tool examines 
        style="width: 100%; height: auto;">
   <figcaption><em>Exploring which frequencies collectively contribute the greatest proportion of the sound energy.</em></figcaption>
 </figure>  
-
 <br>
 
 This provides another way to investigate whether the sound energy is concentrated within a relatively narrow set of frequencies or distributed more widely.
@@ -134,7 +132,6 @@ Different frequency components may decay at different rates, changing the percei
        style="width: 100%; height: auto;">
   <figcaption><em>The evolution of sound energy within each frequency band following the initial strike.</em></figcaption>
 </figure>
-
 <br>
 
 Examining these changes provides insight into the relationship between the initial impact, the subsequent cymbal's sustain. 
@@ -156,7 +153,6 @@ K-means clustering is then applied to identify groups of frequently occurring do
        style="width: 100%; height: auto;">
   <figcaption><em>Changes in the dominant frequency over time.</em></figcaption>
 </figure>
-
 <br>
 
 For this recording, the three frequency cluster centres are:
@@ -183,7 +179,6 @@ Pitch estimation is applied throughout the recording, followed by clustering of 
        style="width: 100%; height: auto;">
   <figcaption><em>Estimated fundamental pitches at different points in the recording.</em></figcaption>
 </figure>
-
 <br>
 
 For this recording, the two cluster centres are:
